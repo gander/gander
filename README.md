@@ -1,6 +1,7 @@
 <div align="center">
 <a href="https://github.com/gander"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/gander.svg" alt="Gander" width="100" height="100"></a>
 <a href="https://github.com/gander-tools"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/tools.svg" alt="Tools" width="100" height="100"></a>
+<a href="https://github.com/gander-workers"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/workers.svg" alt="Workers" width="100" height="100"></a>
 <a href="https://github.com/gander-pages"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/pages.svg" alt="Pages" width="100" height="100"></a>
 <a href="https://github.com/gander-labs"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/labs.svg" alt="Labs" width="100" height="100"></a>
 <a href="https://github.com/gander-actions"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/actions.svg" alt="Actions" width="100" height="100"></a>
