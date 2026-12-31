@@ -5,8 +5,8 @@ Read it fully before touching anything.
 
 ## What the tiles are
 
-Every Gander profile shows the same grid of 18 square tiles (a duck or logo with a name below), each linking to an organization:
-`Gander`, `Tools`, `Pages`, `Labs`, `Actions`, `APIs`, `Data`, `MCP`, `n8n`, `Schemas`, `Settings`, `Skills`, `Templates`, `Scripts`, `Containers`, `Examples`, `Archive`, `Diff Voyager` (in this order).
+Every Gander profile shows the same grid of 19 square tiles (a duck or logo with a name below), each linking to an organization:
+`Gander`, `Tools`, `Workers`, `Pages`, `Labs`, `Actions`, `APIs`, `Data`, `MCP`, `n8n`, `Schemas`, `Settings`, `Skills`, `Templates`, `Scripts`, `Containers`, `Examples`, `Archive`, `Diff Voyager` (in this order).
 
 ## Where things live
 
@@ -17,7 +17,7 @@ Every Gander profile shows the same grid of 18 square tiles (a duck or logo with
 | Duck color library | `~/Obrazy/Duck SVG/duck-<color>.svg` (use a color no other organization uses) |
 | Diff Voyager logo (light and dark) | `diff-voyager/.github` -> `assets/diff-voyager-{light,dark}.svg` (only logotypes live there, no ducks) |
 | Grid in the user profile | `gander/gander` -> `README.md` |
-| Grid in each organization profile | `gander-<org>/.github` -> `profile/README.md` (all 16 organizations) |
+| Grid in each organization profile | `gander-<org>/.github` -> `profile/README.md` (all 17 organizations) |
 
 Tile keys: the organization name without `gander-` (`tools`, `n8n`, ...), `gander` for the user, `diff-voyager` for Diff Voyager.
 The `diff-voyager` organization is outside the `gander-*` wildcard on purpose; it is an explicit exception, and nothing else in it may be touched.
